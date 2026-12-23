@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @AhmadAzul
-- 👀 I’m interested in ... Game development
-- 🌱 I’m currently learning ...game development and Web security 🤗
+- 👀 I’m interested in ... CyberSecurity offsec
+- 🌱 I’m currently learning ...Networking and Web security 🤗
 - 💞️ I’m looking to collaborate on computing related stuffs.
 - 📫 How to reach me ...
 forvider@gmail.com
